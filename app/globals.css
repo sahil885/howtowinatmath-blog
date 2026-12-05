@@ -92,6 +92,9 @@ img { max-width: 100%; height: auto; }
 .callout-box { background: var(--blue-light); border-left: 4px solid var(--blue); border-radius: 0 8px 8px 0; padding: 1.25rem 1.5rem; margin: 1.75rem 0; }
 .callout-box .callout-title { font-family: Arial,sans-serif; font-weight: 700; color: var(--blue-dark); font-size: .9rem; text-transform: uppercase; letter-spacing: .04em; margin-bottom: .5rem; }
 .callout-box p { margin-bottom: 0; }
+.sponsored-box { background: var(--gray-100); border: 1px solid var(--gray-200); border-radius: 8px; padding: 1.25rem 1.5rem; margin: 1.75rem 0; }
+.sponsored-box .sponsored-label { font-family: Arial,sans-serif; font-weight: 700; color: var(--gray-600); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: .6rem; }
+.sponsored-box p:last-child { margin-bottom: 0; }
 
 /* Related */
 .related-posts { border-top: 2px solid var(--gray-200); padding-top: 2rem; margin-top: 3rem; }

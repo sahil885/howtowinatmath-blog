@@ -167,6 +167,13 @@ function renderBlock(block: ContentBlock, index: number, audience: Audience) {
           <RichText text={block.text} />
         </div>
       );
+    case 'sponsored':
+      return (
+        <aside key={index} className="sponsored-box" aria-label="Sponsored">
+          <div className="sponsored-label">Sponsored</div>
+          {block.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
+        </aside>
+      );
     case 'table':
       return (
         <div key={index} className="table-wrap">
